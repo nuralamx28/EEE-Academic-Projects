@@ -1,0 +1,19 @@
+* source AAAAA
+R_R7         N06754 N06781  1k  
+R_R8         N06781 N06896  1k  
+C_C3         N06754 0  0.01u  
+V_V1         VCC 0 12
+X_U4A         N00980 N00858 VCC -VCC N00895 TL072/301/TI
+C_C4         N06781 0  0.01u  
+V_V2         -VCC 0 -12
+R_R5         N01390 N01412  100k  
+C_C5         N06896 0  0.01u  
+R_R1         N00858 N00895  16.66k  
+C_C1         N01390 N01412  0.01u IC=1 
+R_R2         N00895 N00980  100k  
+X_U5A         0 N01390 VCC -VCC N01412 TL072/301/TI
+R_R3         N00980 0  86k  
+X_U6A         N06896 N07171 VCC -VCC N07171 TL072/301/TI
+R_R4         N00895 N01390  10k  
+C_C2         N00858 0  0.01u IC=1 
+R_R6         N01412 N06754  1k  

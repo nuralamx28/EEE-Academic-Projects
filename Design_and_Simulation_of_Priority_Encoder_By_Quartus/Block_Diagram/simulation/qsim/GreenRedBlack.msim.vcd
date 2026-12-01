@@ -1,0 +1,120 @@
+$comment
+	File created using the following command:
+		vcd file GreenRedBlack.msim.vcd -direction
+$end
+$date
+	Thu Mar 13 01:58:26 2025
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module GreenRedBlack_vlg_vec_tst $end
+$var reg 1 ! BLACK $end
+$var reg 1 " GREEN $end
+$var reg 1 # RED $end
+$var wire 1 $ LED1 $end
+$var wire 1 % LED2 $end
+$var wire 1 & LED3 $end
+$var wire 1 ' sampler $end
+$scope module i1 $end
+$var wire 1 ( gnd $end
+$var wire 1 ) vcc $end
+$var wire 1 * unknown $end
+$var tri1 1 + devclrn $end
+$var tri1 1 , devpor $end
+$var tri1 1 - devoe $end
+$var wire 1 . LED1~output_o $end
+$var wire 1 / LED2~output_o $end
+$var wire 1 0 LED3~output_o $end
+$var wire 1 1 GREEN~input_o $end
+$var wire 1 2 BLACK~input_o $end
+$var wire 1 3 RED~input_o $end
+$var wire 1 4 inst7~combout $end
+$var wire 1 5 inst8~0_combout $end
+$var wire 1 6 inst10~combout $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+0#
+1$
+1%
+1&
+x'
+0(
+1)
+x*
+1+
+1,
+1-
+1.
+1/
+10
+01
+02
+03
+14
+15
+16
+$end
+#10000
+1#
+13
+0'
+06
+05
+04
+00
+0/
+0.
+0&
+0%
+0$
+#20000
+1!
+0#
+12
+03
+1'
+15
+1/
+1%
+#30000
+1#
+13
+0'
+#40000
+1"
+0!
+0#
+11
+02
+03
+1'
+05
+14
+0/
+1.
+0%
+1$
+#50000
+1#
+13
+0'
+#60000
+1!
+0#
+12
+03
+1'
+#70000
+1#
+13
+0'
+#80000

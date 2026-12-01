@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dE:\BSc in EEE\2.1\Digital Electronoics\Quartus Simulations\assignment\New folder\simulation\qsim
+vGreenRedBlack
+Z1 !s100 @mVe>U3L2mk4NaHelIo;l2
+Z2 IQci3??>]M3I@OG=dD<Z<e2
+Z3 VMTfW>dFWK]]NlB9b=QnKE3
+Z4 dE:\BSc in EEE\2.1\Digital Electronoics\Quartus Simulations\assignmentDLD\Block_Diagram\simulation\qsim
+Z5 w1741809505
+Z6 8GreenRedBlack.vo
+Z7 FGreenRedBlack.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|GreenRedBlack.vo|
+Z10 o-work work -O0
+Z11 n@green@red@black
+!i10b 1
+!s85 0
+Z12 !s108 1741809506.171000
+Z13 !s107 GreenRedBlack.vo|
+!s101 -O0
+vGreenRedBlack_vlg_check_tst
+!i10b 1
+Z14 !s100 _778H_@ONL@@o<kmCG9`l2
+Z15 IZVUDDVNfLS@KWZ2zF:hAQ1
+Z16 VWLfOlD2Ghi9OfANhgMXAk0
+R4
+Z17 w1741809504
+Z18 8GreenRedBlack.vt
+Z19 FGreenRedBlack.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z20 !s108 1741809506.251000
+Z21 !s107 GreenRedBlack.vt|
+Z22 !s90 -work|work|GreenRedBlack.vt|
+!s101 -O0
+R10
+Z23 n@green@red@black_vlg_check_tst
+vGreenRedBlack_vlg_sample_tst
+!i10b 1
+Z24 !s100 co2iX<n5`;fGCj5i2d^5Z3
+Z25 IgHE^SM=oe;XzF2Y<:>ROI1
+Z26 V;XTm`3ITKeNG1:bl2:cD]2
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@green@red@black_vlg_sample_tst
+vGreenRedBlack_vlg_vec_tst
+!i10b 1
+Z28 !s100 2kV1NKFzGPIR;?zQ[3>J>0
+Z29 IfUjWWM7;1h3`:C8zAm]l]2
+Z30 V?7olM]MGPIT7oAhzUSlS=0
+R4
+R17
+R18
+R19
+Z31 L0 210
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z32 n@green@red@black_vlg_vec_tst

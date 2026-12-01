@@ -1,0 +1,12 @@
+|priority_encoder
+G => Decoder0.IN0
+G => NO_INPUT.IN0
+B => Decoder0.IN1
+B => NO_INPUT.IN1
+R => Decoder0.IN2
+R => NO_INPUT.IN1
+LED[0] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+LED[1] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+NO_INPUT <= NO_INPUT.DB_MAX_OUTPUT_PORT_TYPE
+
+

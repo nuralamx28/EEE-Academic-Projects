@@ -1,0 +1,202 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
+
+// DATE "03/13/2025 02:01:09"
+
+// 
+// Device: Altera EP4CGX15BF14C6 Package FBGA169
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module GreenRedBlack (
+	LED1,
+	BLACK,
+	RED,
+	GREEN,
+	LED2,
+	LED3);
+output 	LED1;
+input 	BLACK;
+input 	RED;
+input 	GREEN;
+output 	LED2;
+output 	LED3;
+
+// Design Ports Information
+// LED1	=>  Location: PIN_N13,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// LED2	=>  Location: PIN_M6,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// LED3	=>  Location: PIN_L7,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// GREEN	=>  Location: PIN_L4,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// BLACK	=>  Location: PIN_N9,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// RED	=>  Location: PIN_K9,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \LED1~output_o ;
+wire \LED2~output_o ;
+wire \LED3~output_o ;
+wire \GREEN~input_o ;
+wire \BLACK~input_o ;
+wire \RED~input_o ;
+wire \inst7~combout ;
+wire \inst8~0_combout ;
+wire \inst10~combout ;
+
+
+// Location: IOOBUF_X33_Y10_N9
+cycloneiv_io_obuf \LED1~output (
+	.i(\inst7~combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\LED1~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \LED1~output .bus_hold = "false";
+defparam \LED1~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X12_Y0_N9
+cycloneiv_io_obuf \LED2~output (
+	.i(\inst8~0_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\LED2~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \LED2~output .bus_hold = "false";
+defparam \LED2~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X14_Y0_N2
+cycloneiv_io_obuf \LED3~output (
+	.i(\inst10~combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\LED3~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \LED3~output .bus_hold = "false";
+defparam \LED3~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X8_Y0_N8
+cycloneiv_io_ibuf \GREEN~input (
+	.i(GREEN),
+	.ibar(gnd),
+	.o(\GREEN~input_o ));
+// synopsys translate_off
+defparam \GREEN~input .bus_hold = "false";
+defparam \GREEN~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X20_Y0_N1
+cycloneiv_io_ibuf \BLACK~input (
+	.i(BLACK),
+	.ibar(gnd),
+	.o(\BLACK~input_o ));
+// synopsys translate_off
+defparam \BLACK~input .bus_hold = "false";
+defparam \BLACK~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X22_Y0_N1
+cycloneiv_io_ibuf \RED~input (
+	.i(RED),
+	.ibar(gnd),
+	.o(\RED~input_o ));
+// synopsys translate_off
+defparam \RED~input .bus_hold = "false";
+defparam \RED~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X14_Y1_N0
+cycloneiv_lcell_comb inst7(
+// Equation(s):
+// \inst7~combout  = (\GREEN~input_o ) # ((!\BLACK~input_o  & !\RED~input_o ))
+
+	.dataa(\GREEN~input_o ),
+	.datab(\BLACK~input_o ),
+	.datac(gnd),
+	.datad(\RED~input_o ),
+	.cin(gnd),
+	.combout(\inst7~combout ),
+	.cout());
+// synopsys translate_off
+defparam inst7.lut_mask = 16'hAABB;
+defparam inst7.sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X14_Y1_N2
+cycloneiv_lcell_comb \inst8~0 (
+// Equation(s):
+// \inst8~0_combout  = (!\GREEN~input_o  & ((\BLACK~input_o ) # (!\RED~input_o )))
+
+	.dataa(\GREEN~input_o ),
+	.datab(\BLACK~input_o ),
+	.datac(gnd),
+	.datad(\RED~input_o ),
+	.cin(gnd),
+	.combout(\inst8~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst8~0 .lut_mask = 16'h4455;
+defparam \inst8~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X14_Y1_N12
+cycloneiv_lcell_comb inst10(
+// Equation(s):
+// \inst10~combout  = (!\GREEN~input_o  & (!\BLACK~input_o  & !\RED~input_o ))
+
+	.dataa(\GREEN~input_o ),
+	.datab(\BLACK~input_o ),
+	.datac(gnd),
+	.datad(\RED~input_o ),
+	.cin(gnd),
+	.combout(\inst10~combout ),
+	.cout());
+// synopsys translate_off
+defparam inst10.lut_mask = 16'h0011;
+defparam inst10.sum_lutc_input = "datac";
+// synopsys translate_on
+
+assign LED1 = \LED1~output_o ;
+
+assign LED2 = \LED2~output_o ;
+
+assign LED3 = \LED3~output_o ;
+
+endmodule
